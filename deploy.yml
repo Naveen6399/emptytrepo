@@ -4,7 +4,13 @@ kind: Deployment
 metadata:
   name: nginxdeploy
 spec:
-  replicas: 2
+  replicas: 4
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 2
+      maxUnavailable: 1
+
   selector:
     matchLabels:
       app: nginx
