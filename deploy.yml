@@ -39,7 +39,7 @@ spec:
               subPath: input
       resources:
         limits:
-          cpu: 400m
+          cpu: 500m
           memory: 400Mi
         requests:
           cpu: 200m
