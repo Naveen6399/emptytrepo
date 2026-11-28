@@ -23,6 +23,13 @@ spec:
             - mountPath: /usr/share/nginx/html/index.html
               name: nginxvol
               subPath: input
+      resources:
+        limits:
+          cpu: 400m
+          memory: 400Mi
+        requests:
+          cpu: 200m
+          memory: 100Mi
 
       volumes:
         - name: nginxvol
